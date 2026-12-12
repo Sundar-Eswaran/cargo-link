@@ -1,0 +1,27 @@
+route_id,origin,destination,modes_available,distance_km,avg_transit_days,avg_cost_inr_per_kg,port_used,avg_co2e_kg_per_ton
+RT001,Trivandrum,Coimbatore,Rail+Ocean+Road,696,9.2,30.74,Tuticorin Port,45.1
+RT002,Kochi,Surat,Road+Rail,1024,4.1,44.75,N/A,103.1
+RT003,Pune,Kolkata,Ocean+Road,449,1.3,12.11,Kochi Port,92.3
+RT004,Delhi,Kochi,Ocean,1916,10.2,34.43,Vizag Port,105.0
+RT005,Ahmedabad,Tuticorin,Road+Rail+Ocean,2142,11.6,13.79,Vizag Port,82.8
+RT006,Hyderabad,Kolkata,Road,549,1.9,39.64,N/A,46.0
+RT007,Pune,Chennai,Road+Rail+Ocean,2068,10.3,10.28,Chennai Port,98.2
+RT008,Kolkata,Delhi,Ocean+Rail+Road,2098,9.6,34.62,Kolkata Port,38.3
+RT009,Ahmedabad,Surat,Rail+Road+Ocean,1479,3.3,12.49,Tuticorin Port,28.6
+RT010,Bengaluru,Nagpur,Road+Rail,2167,6.2,35.34,N/A,62.9
+RT011,Hyderabad,Vizag,Rail+Ocean,1538,1.5,44.8,Kolkata Port,99.5
+RT012,Kolkata,Bengaluru,Rail+Road+Ocean,558,11.3,14.84,Mumbai Port (JNPT),60.4
+RT013,Hyderabad,Ahmedabad,Road,1700,3.1,12.67,N/A,101.8
+RT014,Delhi,Vizag,Ocean+Rail+Road,872,9.9,3.66,Kolkata Port,98.6
+RT015,Hyderabad,Nagpur,Rail+Ocean,1160,5.1,24.12,Tuticorin Port,47.7
+RT016,Surat,Kochi,Road+Rail,1151,8.5,10.46,N/A,50.7
+RT017,Nagpur,Hyderabad,Ocean,373,2.7,43.88,Mumbai Port (JNPT),47.6
+RT018,Surat,Chennai,Rail,2092,7.5,15.17,N/A,93.3
+RT019,Ahmedabad,Kochi,Ocean+Rail,429,6.7,34.99,Tuticorin Port,97.7
+RT020,Kochi,Vizag,Ocean,1846,9.2,6.29,Kochi Port,106.3
+RT021,Kolkata,Mumbai,Ocean+Rail,1493,11.8,27.6,Kolkata Port,117.1
+RT022,Mumbai,Vizag,Ocean,1523,9.2,10.26,Kolkata Port,49.9
+RT023,Trivandrum,Tuticorin,Road+Ocean+Rail,2036,3.4,23.47,Vizag Port,29.5
+RT024,Kochi,Trivandrum,Road+Rail+Ocean,1346,9.4,26.63,Tuticorin Port,107.2
+RT025,Chennai,Mumbai,Rail+Road+Ocean,779,9.9,36.36,Chennai Port,19.6
+RT026,Trivandrum,Mumbai,Ocean+Road+Rail,273,2.1,13.73,Tuticorin Port,100.8

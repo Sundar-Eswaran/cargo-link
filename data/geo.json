@@ -1,0 +1,27 @@
+{
+  "cities": {
+    "Ahmedabad": {"lat": 23.0225, "lon": 72.5714, "state": "Gujarat", "region": "West"},
+    "Bengaluru": {"lat": 12.9716, "lon": 77.5946, "state": "Karnataka", "region": "South"},
+    "Chennai": {"lat": 13.0827, "lon": 80.2707, "state": "Tamil Nadu", "region": "South"},
+    "Coimbatore": {"lat": 11.0168, "lon": 76.9558, "state": "Tamil Nadu", "region": "South"},
+    "Delhi": {"lat": 28.6139, "lon": 77.2090, "state": "Delhi", "region": "North"},
+    "Hyderabad": {"lat": 17.3850, "lon": 78.4867, "state": "Telangana", "region": "South"},
+    "Kochi": {"lat": 9.9312, "lon": 76.2673, "state": "Kerala", "region": "South"},
+    "Kolkata": {"lat": 22.5726, "lon": 88.3639, "state": "West Bengal", "region": "East"},
+    "Mumbai": {"lat": 19.0760, "lon": 72.8777, "state": "Maharashtra", "region": "West"},
+    "Nagpur": {"lat": 21.1458, "lon": 79.0882, "state": "Maharashtra", "region": "Central"},
+    "Pune": {"lat": 18.5204, "lon": 73.8567, "state": "Maharashtra", "region": "West"},
+    "Surat": {"lat": 21.1702, "lon": 72.8311, "state": "Gujarat", "region": "West"},
+    "Trivandrum": {"lat": 8.5241, "lon": 76.9366, "state": "Kerala", "region": "South"},
+    "Tuticorin": {"lat": 8.7642, "lon": 78.1348, "state": "Tamil Nadu", "region": "South"},
+    "Vizag": {"lat": 17.6868, "lon": 83.2185, "state": "Andhra Pradesh", "region": "East"}
+  },
+  "ports": {
+    "Chennai Port": {"lat": 13.1067, "lon": 80.2983, "city": "Chennai"},
+    "Kochi Port": {"lat": 9.9674, "lon": 76.2674, "city": "Kochi"},
+    "Kolkata Port": {"lat": 22.5469, "lon": 88.3137, "city": "Kolkata"},
+    "Mumbai Port (JNPT)": {"lat": 18.9499, "lon": 72.9512, "city": "Mumbai"},
+    "Tuticorin Port": {"lat": 8.7495, "lon": 78.1984, "city": "Tuticorin"},
+    "Vizag Port": {"lat": 17.6883, "lon": 83.2856, "city": "Vizag"}
+  }
+}

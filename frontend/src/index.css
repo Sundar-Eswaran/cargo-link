@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-espresso: #2B2018;
+  --surface-mocha: #5B4632;
+  --accent-champagne: #F4D9A0;
+  --accent-amber: #C8792C;
+  --surface-cream: #FBF3E2;
+  --status-sage: #7A9A6B;
+  --status-crimson: #A63D2F;
+}
+
+@layer base {
+  body {
+    font-family: "DM Sans", system-ui, sans-serif;
+    background-color: #2B2018;
+    color: #FBF3E2;
+  }
+
+  h1, h2, .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  input, select, textarea {
+    background-color: #1E1610;
+    color: #FBF3E2;
+  }
+}
+
+/* Warm studio glassmorphism & subtle window-ray background */
+.luxury-glass {
+  background: linear-gradient(145deg, rgba(91, 70, 50, 0.52), rgba(43, 32, 24, 0.78));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(244, 217, 160, 0.22);
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.65);
+}
+
+.luxury-card-light {
+  background: linear-gradient(180deg, #FBF3E2 0%, #F4E7CE 100%);
+  color: #2B2018;
+  border: 1px solid rgba(91, 70, 50, 0.2);
+}
+
+.studio-rays {
+  background-image:
+    radial-gradient(ellipse 60% 45% at 80% 10%, rgba(244, 217, 160, 0.14), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 15% 85%, rgba(200, 121, 44, 0.12), transparent 65%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

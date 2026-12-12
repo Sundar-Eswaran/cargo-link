@@ -1,0 +1,139 @@
+{
+  "cargo.csv": {
+    "cargo_id": "str",
+    "exporter_name": "str",
+    "cargo_type": "str",
+    "weight_kg": "int64",
+    "volume_m3": "float64",
+    "origin_city": "str",
+    "destination_city": "str",
+    "temperature_requirement": "str",
+    "manufacturing_date": "str",
+    "expiry_date": "str",
+    "remaining_shelf_life_days": "int64",
+    "estimated_transit_days": "int64",
+    "is_hazardous": "bool",
+    "hazard_class": "str",
+    "fragility": "str",
+    "sharing_preference": "str"
+  },
+  "compatibility.csv": {
+    "pair_id": "str",
+    "cargo_id_a": "str",
+    "cargo_id_b": "str",
+    "temperature_conflict": "bool",
+    "hazard_conflict": "bool",
+    "expiry_risk": "bool",
+    "fragility_a": "str",
+    "fragility_b": "str",
+    "compatibility_decision": "str"
+  },
+  "consolidation.csv": {
+    "consolidation_group_id": "str",
+    "container_id": "str",
+    "cargo_id_1": "str",
+    "cargo_id_2": "str",
+    "route": "str",
+    "combined_weight_kg": "int64",
+    "combined_volume_m3": "float64",
+    "status": "str"
+  },
+  "containers.csv": {
+    "container_id": "str",
+    "provider_id": "str",
+    "container_type": "str",
+    "capacity_m3": "float64",
+    "current_utilization_pct": "float64",
+    "available_space_m3": "float64",
+    "origin_city": "str",
+    "destination_city": "str",
+    "departure_date": "str",
+    "temperature_capability": "str",
+    "health_score": "float64",
+    "status": "str"
+  },
+  "iot_sensor_data.csv": {
+    "reading_id": "str",
+    "container_id": "str",
+    "timestamp": "str",
+    "temperature_c": "float64",
+    "humidity_pct": "float64",
+    "shock_g": "float64",
+    "gps_lat": "float64",
+    "gps_lon": "float64",
+    "door_open": "bool",
+    "anomaly_flag": "bool"
+  },
+  "loading_plans.csv": {
+    "loading_plan_id": "str",
+    "container_id": "str",
+    "num_cargo_items": "int64",
+    "utilization_after_pct": "float64",
+    "weight_distribution": "str",
+    "loading_risk": "str"
+  },
+  "providers.csv": {
+    "provider_id": "str",
+    "company_name": "str",
+    "hq_city": "str",
+    "gst_verified": "bool",
+    "years_in_business": "int64",
+    "fleet_size": "int64",
+    "verification_status": "str",
+    "trust_score": "float64",
+    "on_time_delivery_pct": "float64",
+    "past_disputes": "int64",
+    "registered_on": "str"
+  },
+  "recommendations.csv": {
+    "recommendation_id": "str",
+    "cargo_id": "str",
+    "container_id": "str",
+    "compatibility_score": "float64",
+    "space_fit_score": "float64",
+    "route_match_score": "float64",
+    "container_health_score": "float64",
+    "overall_score": "float64",
+    "decision": "str"
+  },
+  "routes.csv": {
+    "route_id": "str",
+    "origin": "str",
+    "destination": "str",
+    "modes_available": "str",
+    "distance_km": "int64",
+    "avg_transit_days": "float64",
+    "avg_cost_inr_per_kg": "float64",
+    "port_used": "str",
+    "avg_co2e_kg_per_ton": "float64"
+  },
+  "shipments.csv": {
+    "shipment_id": "str",
+    "cargo_id": "str",
+    "container_id": "str",
+    "provider_id": "str",
+    "route_matched": "bool",
+    "booking_date": "str",
+    "status": "str",
+    "price_inr": "int64",
+    "consolidated": "bool",
+    "delay_days": "int64",
+    "delivered_on_time": "bool"
+  },
+  "sustainability.csv": {
+    "metric_id": "str",
+    "shipment_id": "str",
+    "baseline_co2e_kg": "float64",
+    "optimized_co2e_kg": "float64",
+    "estimated_co2e_saved_kg": "float64",
+    "saving_ratio": "float64",
+    "assumption_note": "str"
+  },
+  "tracking_events.csv": {
+    "event_id": "str",
+    "shipment_id": "str",
+    "event_status": "str",
+    "event_timestamp": "str",
+    "location": "str"
+  }
+}

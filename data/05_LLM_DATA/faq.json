@@ -1,0 +1,30 @@
+[
+  {
+    "question": "How is available container space calculated?",
+    "answer": "Edge AI estimates occupied volume from camera images; this is compared against the provider-declared space. A large mismatch is flagged for manual verification."
+  },
+  {
+    "question": "Can two different exporters share the same container?",
+    "answer": "Only if the AI compatibility engine approves them based on temperature, expiry margin, hazard class, and fragility. Otherwise the shipment stays private or goes CONDITIONAL for manual review."
+  },
+  {
+    "question": "What happens if cargo is hazardous?",
+    "answer": "Hazardous cargo is never auto-consolidated with other cargo by the AI. Platform rules and applicable dangerous-goods regulations govern segregation; the AI does not issue regulatory certification."
+  },
+  {
+    "question": "How is the recommended container chosen?",
+    "answer": "A weighted score combines compatibility, space fit, route match, and container health. The container with the highest overall_score is recommended, with a plain-language explanation."
+  },
+  {
+    "question": "Is the CO2e saving figure measured or estimated?",
+    "answer": "It is an estimate based on defined emission-factor assumptions, not a certified or measured figure. This is stated explicitly wherever it's shown."
+  },
+  {
+    "question": "What happens if the container has no internet connection during inspection?",
+    "answer": "Edge AI runs the damage detection and space estimation locally and stores results in SQLite. Once internet is available, results sync to the cloud and the Digital Twin updates."
+  },
+  {
+    "question": "Who is responsible if AI-recommended cargo consolidation leads to damage?",
+    "answer": "The AI provides decision support only. Final responsibility for accepting a consolidation or loading plan rests with the provider/exporter as per platform terms."
+  }
+]

@@ -1,0 +1,6 @@
+﻿.pgdata/
+backend/.env
+frontend/.env
+frontend/node_modules/
+backend/__pycache__/
+.venv/

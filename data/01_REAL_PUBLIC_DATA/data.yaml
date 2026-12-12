@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 8
+names: ['bent', 'broken', 'crack', 'dent', 'hole', 'rust', 'scratch', 'weld_damage']
+
+roboflow:
+  workspace: sundars-workspace-e9byr
+  project: container-damage-aeiq9-bo7y1
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sundars-workspace-e9byr/container-damage-aeiq9-bo7y1/dataset/1

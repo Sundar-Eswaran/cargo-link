@@ -1,0 +1,501 @@
+sample_id,user_utterance,intent_label,language_mix
+MULTI0001,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0002,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0003,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0004,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0005,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0006,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0007,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0008,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0009,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0010,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0011,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0012,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0013,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0014,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0015,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0016,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0017,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0018,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0019,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0020,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0021,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0022,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0023,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0024,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0025,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0026,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0027,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0028,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0029,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0030,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0031,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0032,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0033,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0034,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0035,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0036,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0037,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0038,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0039,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0040,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0041,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0042,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0043,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0044,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0045,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0046,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0047,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0048,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0049,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0050,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0051,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0052,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0053,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0054,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0055,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0056,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0057,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0058,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0059,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0060,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0061,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0062,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0063,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0064,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0065,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0066,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0067,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0068,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0069,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0070,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0071,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0072,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0073,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0074,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0075,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0076,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0077,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0078,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0079,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0080,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0081,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0082,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0083,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0084,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0085,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0086,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0087,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0088,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0089,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0090,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0091,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0092,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0093,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0094,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0095,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0096,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0097,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0098,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0099,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0100,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0101,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0102,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0103,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0104,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0105,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0106,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0107,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0108,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0109,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0110,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0111,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0112,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0113,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0114,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0115,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0116,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0117,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0118,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0119,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0120,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0121,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0122,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0123,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0124,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0125,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0126,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0127,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0128,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0129,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0130,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0131,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0132,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0133,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0134,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0135,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0136,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0137,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0138,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0139,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0140,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0141,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0142,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0143,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0144,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0145,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0146,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0147,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0148,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0149,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0150,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0151,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0152,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0153,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0154,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0155,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0156,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0157,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0158,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0159,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0160,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0161,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0162,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0163,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0164,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0165,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0166,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0167,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0168,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0169,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0170,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0171,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0172,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0173,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0174,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0175,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0176,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0177,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0178,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0179,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0180,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0181,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0182,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0183,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0184,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0185,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0186,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0187,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0188,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0189,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0190,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0191,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0192,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0193,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0194,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0195,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0196,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0197,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0198,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0199,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0200,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0201,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0202,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0203,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0204,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0205,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0206,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0207,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0208,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0209,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0210,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0211,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0212,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0213,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0214,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0215,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0216,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0217,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0218,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0219,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0220,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0221,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0222,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0223,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0224,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0225,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0226,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0227,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0228,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0229,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0230,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0231,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0232,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0233,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0234,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0235,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0236,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0237,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0238,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0239,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0240,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0241,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0242,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0243,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0244,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0245,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0246,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0247,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0248,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0249,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0250,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0251,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0252,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0253,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0254,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0255,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0256,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0257,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0258,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0259,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0260,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0261,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0262,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0263,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0264,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0265,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0266,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0267,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0268,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0269,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0270,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0271,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0272,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0273,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0274,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0275,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0276,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0277,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0278,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0279,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0280,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0281,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0282,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0283,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0284,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0285,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0286,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0287,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0288,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0289,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0290,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0291,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0292,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0293,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0294,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0295,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0296,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0297,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0298,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0299,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0300,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0301,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0302,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0303,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0304,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0305,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0306,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0307,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0308,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0309,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0310,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0311,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0312,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0313,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0314,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0315,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0316,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0317,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0318,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0319,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0320,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0321,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0322,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0323,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0324,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0325,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0326,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0327,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0328,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0329,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0330,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0331,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0332,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0333,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0334,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0335,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0336,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0337,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0338,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0339,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0340,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0341,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0342,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0343,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0344,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0345,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0346,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0347,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0348,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0349,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0350,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0351,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0352,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0353,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0354,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0355,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0356,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0357,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0358,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0359,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0360,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0361,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0362,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0363,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0364,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0365,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0366,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0367,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0368,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0369,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0370,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0371,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0372,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0373,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0374,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0375,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0376,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0377,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0378,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0379,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0380,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0381,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0382,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0383,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0384,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0385,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0386,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0387,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0388,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0389,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0390,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0391,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0392,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0393,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0394,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0395,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0396,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0397,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0398,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0399,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0400,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0401,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0402,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0403,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0404,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0405,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0406,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0407,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0408,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0409,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0410,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0411,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0412,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0413,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0414,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0415,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0416,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0417,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0418,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0419,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0420,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0421,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0422,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0423,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0424,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0425,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0426,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0427,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0428,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0429,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0430,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0431,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0432,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0433,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0434,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0435,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0436,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0437,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0438,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0439,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0440,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0441,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0442,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0443,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0444,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0445,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0446,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0447,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0448,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0449,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0450,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0451,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0452,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0453,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0454,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0455,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0456,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0457,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0458,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0459,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0460,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0461,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0462,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0463,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0464,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0465,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0466,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0467,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0468,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0469,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0470,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0471,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0472,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0473,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0474,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0475,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0476,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0477,Chennai-ல இருந்து Mumbai-க்கு 300 kg auto parts அனுப்பணும்.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0478,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0479,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0480,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0481,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0482,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0483,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0484,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0485,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0486,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0487,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0488,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0489,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0490,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0491,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0492,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0493,I want to send 200 kg electronics from Kochi to Delhi next week.,CREATE_SHIPMENT_REQUEST,ta-en
+MULTI0494,En shipment எங்க இருக்கு இப்போ?,TRACK_SHIPMENT,ta-en
+MULTI0495,இந்த cargo ரெண்டும் ஒரே container-ல போகுமா?,CHECK_COMPATIBILITY,ta-en
+MULTI0496,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en
+MULTI0497,Container CTR0102-ல எவ்வளவு space இருக்கு?,CHECK_CONTAINER_SPACE,ta-en
+MULTI0498,Cheapest route Chennai to Mumbai edhu?,ROUTE_OPTIMIZATION,ta-en
+MULTI0499,Find a container from Surat to Pune please.,SEARCH_CONTAINER,ta-en
+MULTI0500,Enakku Coimbatore to Bangalore container venuma?,SEARCH_CONTAINER,ta-en

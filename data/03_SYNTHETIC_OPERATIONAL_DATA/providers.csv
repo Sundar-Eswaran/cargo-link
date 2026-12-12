@@ -1,0 +1,81 @@
+provider_id,company_name,hq_city,gst_verified,years_in_business,fleet_size,verification_status,trust_score,on_time_delivery_pct,past_disputes,registered_on
+PRV0001,Om Logistics,Ahmedabad,True,8,59,APPROVED,84.8,86.4,4,2025-09-27
+PRV0002,Anna Logistics,Chennai,True,7,61,REJECTED,77.5,81.9,5,2026-07-12
+PRV0003,Anna Freight,Kolkata,True,1,42,PENDING,63.4,66.1,6,2026-02-02
+PRV0004,Om Logistics,Delhi,True,12,90,REJECTED,59.3,61.7,3,2026-05-15
+PRV0005,Om Shipping Lines,Mumbai,True,21,94,REJECTED,55.4,62.7,5,2025-12-08
+PRV0006,Bharat Logistics,Hyderabad,True,4,99,APPROVED,69.5,92.5,1,2026-02-19
+PRV0007,Speed Freight,Pune,True,23,20,REJECTED,79.3,80.8,1,2025-11-05
+PRV0008,Metro Shipping Lines,Coimbatore,True,22,85,APPROVED,57.4,61.3,2,2026-03-07
+PRV0009,Bharat Logistics,Trivandrum,True,7,129,PENDING,92.8,85.1,1,2025-12-27
+PRV0010,National Freight,Ahmedabad,True,24,111,REJECTED,66.6,68.6,1,2026-05-01
+PRV0011,Metro Logistics,Surat,True,4,41,APPROVED,87.8,76.5,0,2026-02-27
+PRV0012,Anna Transport Co,Kolkata,True,18,4,APPROVED,81.8,80.9,2,2026-07-08
+PRV0013,Speed Logistics,Coimbatore,False,6,118,APPROVED,96.5,94.2,2,2026-04-27
+PRV0014,National Transport Co,Nagpur,True,21,78,REJECTED,77.9,66.0,6,2025-11-04
+PRV0015,Sri Transport Co,Bengaluru,False,1,30,APPROVED,92.5,92.4,2,2025-12-14
+PRV0016,Sri Freight,Nagpur,True,3,126,APPROVED,97.8,80.8,1,2025-10-18
+PRV0017,Metro Transport Co,Kochi,True,17,110,APPROVED,95.2,89.5,5,2025-11-24
+PRV0018,Bharat Shipping Lines,Pune,True,15,134,PENDING,51.5,68.8,2,2025-08-24
+PRV0019,Coastal Transport Co,Trivandrum,True,3,17,APPROVED,48.6,61.2,2,2025-09-19
+PRV0020,Coastal Cargo Movers,Pune,False,7,140,APPROVED,84.1,94.4,4,2026-04-13
+PRV0021,Coastal Shipping Lines,Surat,False,7,26,APPROVED,80.6,73.8,3,2026-04-10
+PRV0022,Sri Logistics,Chennai,False,24,88,APPROVED,58.4,67.4,3,2025-10-24
+PRV0023,Anna Freight,Coimbatore,False,8,21,PENDING,88.6,93.4,0,2025-09-08
+PRV0024,Sri Logistics,Nagpur,True,6,106,PENDING,71.0,93.7,0,2025-11-06
+PRV0025,Anna Logistics,Delhi,True,15,75,PENDING,82.6,88.5,6,2026-05-25
+PRV0026,Metro Freight,Trivandrum,True,7,16,REJECTED,84.7,62.4,2,2025-09-12
+PRV0027,Sri Transport Co,Kolkata,True,2,132,APPROVED,91.0,62.7,0,2026-07-25
+PRV0028,Coastal Shipping Lines,Mumbai,True,19,12,REJECTED,49.4,85.6,4,2026-05-08
+PRV0029,Speed Cargo Movers,Trivandrum,True,8,69,PENDING,52.1,85.2,3,2026-01-22
+PRV0030,Om Logistics,Kolkata,True,3,139,APPROVED,72.3,65.2,2,2025-09-18
+PRV0031,Coastal Cargo Movers,Coimbatore,True,15,141,APPROVED,78.0,98.5,5,2026-05-11
+PRV0032,Sri Transport Co,Coimbatore,True,5,69,APPROVED,93.0,89.0,1,2025-12-31
+PRV0033,Bharat Transport Co,Trivandrum,True,7,69,REJECTED,71.4,95.3,6,2025-09-09
+PRV0034,Om Shipping Lines,Hyderabad,True,2,2,APPROVED,86.6,84.8,2,2025-11-04
+PRV0035,Metro Transport Co,Ahmedabad,False,18,4,APPROVED,49.1,94.4,1,2026-05-20
+PRV0036,Sri Cargo Movers,Tuticorin,True,14,34,APPROVED,61.6,95.1,6,2025-09-03
+PRV0037,Speed Freight,Pune,True,22,28,APPROVED,87.1,94.5,3,2026-06-27
+PRV0038,National Freight,Hyderabad,True,6,107,APPROVED,54.7,96.1,6,2026-03-12
+PRV0039,Coastal Cargo Movers,Kochi,True,13,11,PENDING,57.0,91.8,3,2026-02-09
+PRV0040,Bharat Freight,Trivandrum,True,22,51,PENDING,62.7,93.7,6,2026-01-03
+PRV0041,Speed Transport Co,Delhi,True,1,31,APPROVED,54.6,97.5,2,2025-09-02
+PRV0042,Om Transport Co,Delhi,True,24,82,PENDING,77.7,79.9,3,2026-06-05
+PRV0043,Coastal Cargo Movers,Chennai,False,1,135,REJECTED,82.1,96.7,5,2026-07-23
+PRV0044,Coastal Cargo Movers,Delhi,True,22,86,REJECTED,62.0,93.1,5,2026-01-14
+PRV0045,Bharat Shipping Lines,Bengaluru,False,23,77,REJECTED,51.9,76.4,3,2026-07-26
+PRV0046,National Transport Co,Tuticorin,True,13,142,APPROVED,61.4,68.2,6,2026-06-06
+PRV0047,Speed Shipping Lines,Kolkata,False,22,56,REJECTED,70.6,95.1,6,2025-11-08
+PRV0048,Om Cargo Movers,Vizag,True,3,62,APPROVED,57.1,67.8,0,2025-09-06
+PRV0049,Coastal Shipping Lines,Tuticorin,True,15,108,REJECTED,55.5,87.2,3,2026-03-06
+PRV0050,Coastal Freight,Pune,True,25,29,PENDING,56.8,91.4,5,2026-05-06
+PRV0051,Metro Logistics,Vizag,True,4,118,APPROVED,88.3,86.0,4,2026-06-14
+PRV0052,Speed Shipping Lines,Tuticorin,False,18,116,APPROVED,85.2,78.5,2,2025-12-18
+PRV0053,Bharat Transport Co,Kolkata,True,9,114,APPROVED,83.5,69.1,2,2026-01-24
+PRV0054,Om Freight,Kochi,True,13,41,APPROVED,48.5,75.9,4,2026-04-09
+PRV0055,Anna Logistics,Trivandrum,False,13,7,REJECTED,65.5,60.2,2,2026-01-13
+PRV0056,Anna Shipping Lines,Vizag,True,16,58,APPROVED,68.5,61.1,2,2026-07-22
+PRV0057,Anna Freight,Hyderabad,False,5,138,APPROVED,94.0,83.1,5,2025-08-27
+PRV0058,Om Shipping Lines,Kochi,False,6,14,APPROVED,65.5,68.3,2,2026-02-02
+PRV0059,Anna Cargo Movers,Surat,False,9,22,PENDING,46.0,81.0,2,2025-12-06
+PRV0060,Om Logistics,Surat,True,8,53,APPROVED,78.6,69.3,3,2026-07-22
+PRV0061,Om Transport Co,Trivandrum,False,23,67,APPROVED,54.1,83.7,5,2026-08-16
+PRV0062,Om Freight,Coimbatore,True,19,8,APPROVED,76.1,95.4,3,2026-03-05
+PRV0063,Coastal Logistics,Tuticorin,True,4,79,REJECTED,88.5,91.1,4,2025-09-04
+PRV0064,Speed Transport Co,Delhi,True,3,131,APPROVED,45.7,76.4,3,2025-10-07
+PRV0065,Anna Cargo Movers,Pune,False,23,41,PENDING,54.5,80.3,5,2025-12-30
+PRV0066,Metro Shipping Lines,Delhi,True,11,64,APPROVED,60.1,77.6,6,2026-04-08
+PRV0067,Anna Cargo Movers,Chennai,False,11,48,PENDING,56.5,91.1,2,2026-01-04
+PRV0068,Bharat Transport Co,Chennai,True,3,63,PENDING,71.4,89.6,5,2026-04-14
+PRV0069,Metro Shipping Lines,Surat,True,3,77,APPROVED,66.8,69.5,5,2026-06-07
+PRV0070,Speed Shipping Lines,Vizag,True,14,142,APPROVED,64.0,77.7,2,2025-12-20
+PRV0071,Coastal Logistics,Ahmedabad,True,11,32,REJECTED,96.3,86.9,1,2025-12-02
+PRV0072,Metro Cargo Movers,Ahmedabad,True,4,51,APPROVED,57.3,67.0,0,2026-08-11
+PRV0073,National Cargo Movers,Chennai,True,18,76,APPROVED,79.4,89.4,0,2025-08-20
+PRV0074,Bharat Shipping Lines,Kolkata,False,11,49,APPROVED,58.6,93.6,0,2025-09-16
+PRV0075,Anna Shipping Lines,Mumbai,True,5,40,REJECTED,96.3,63.3,1,2025-10-13
+PRV0076,Anna Transport Co,Tuticorin,True,25,135,PENDING,69.3,77.3,6,2026-06-11
+PRV0077,Anna Cargo Movers,Tuticorin,True,20,27,APPROVED,78.8,70.3,0,2025-11-02
+PRV0078,Coastal Freight,Vizag,True,6,2,PENDING,69.3,83.2,2,2025-08-30
+PRV0079,Coastal Cargo Movers,Ahmedabad,True,23,118,APPROVED,82.1,96.0,6,2026-06-30
+PRV0080,Coastal Shipping Lines,Mumbai,True,21,40,APPROVED,89.6,62.8,1,2026-01-18
